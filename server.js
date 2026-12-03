@@ -489,8 +489,8 @@ app.get("/api/busquedas/repartidores-volumen", async (req, res) => {
 
 connectDB()
   .then(() => {
-    app.listen(PORT, () => {
-      console.log(`Servidor corriendo en http://localhost:${PORT}`);
+    app.listen(PORT, "0.0.0.0", () => {
+      console.log(`Servidor corriendo en el puerto ${PORT}`);
     });
   })
   .catch((err) => {
